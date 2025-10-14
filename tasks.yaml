@@ -1,0 +1,128 @@
+Tasks:
+  GENE_ALIAS:
+    decision_criteria: "If the both NCBI and HGNC data are available, prefer HGNC data"
+    steps:
+      - methodology: "NCBI Data"
+        actions:
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gene&retmax=5&retmode=json&sort=relevance&term={term}"
+            data_to_extract: "list of identifiers"
+            is_api: true
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&retmax=20&retmode=json&id={list of all identifiers}"
+            data_to_extract: "extract gene symbol"
+            is_api: true
+            preferences: "term"
+
+      - methodology: "HGNC Data"
+        actions:
+          - url: "https://www.genenames.org/tools/search/#!/?query={term}"
+            data_to_extract: "gene name, symbol, aliases"
+            is_api: false
+            preferences: "term"
+
+  GENE_DISEASE_ASSOCIATION:
+    decision_criteria: "From the results, select all the entries where 'oid' starts with '*'. For each selected entry, return only the gene symbol, which is the text after the last semicolon in the 'title' field. you can return more than one word answer and separate them with comma"
+    steps:
+      - methodology: "NCBI Data"
+        actions:
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=omim&retmax=15&retmode=json&sort=relevance&term={term}"
+            data_to_extract: "list of identifiers"
+            is_api: true
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=omim&retmax=20&retmode=json&id={list of all identifiers}"
+            data_to_extract: "extract gene-disease association"
+            is_api: true
+            preferences: "term"
+
+
+  GENE_LOCATION:
+    decision_criteria: "If both NCBI and UCSC data are available, prefer UCSC data, the answer is chr<chromosome_number>"
+    steps:
+      - methodology: "NCBI Data"
+        actions:
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gene&retmax=5&retmode=json&sort=relevance&term={term}"
+            data_to_extract: "list of identifiers"
+            is_api: true
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&retmax=20&retmode=json&id={list of all identifiers}"
+            data_to_extract: "extract chromosome location"
+            is_api: true
+            preferences: "term"
+
+      - methodology: "UCSC Data"
+        actions:
+          - url: "https://api.genome.ucsc.edu/search?search={term};genome=hg38"
+            data_to_extract: "gene position, chromosome"
+            is_api: true
+            preferences: "term"
+
+
+  SNP_LOCATION:
+    decision_criteria: "the answer is chr<chromosome_number>"
+    steps:
+      - methodology: "NCBI Data"
+        actions:
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=snp&retmax=5&retmode=json&sort=relevance&term={term}"
+            data_to_extract: "list of identifiers"
+            is_api: true
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=snp&retmax=20&retmode=json&id={list of all identifiers}"
+            data_to_extract: "extract SNP location"
+            is_api: true
+            preferences: "term"
+
+
+  PROTEIN_CODING_GENES:
+    decision_criteria: "if it is a protein coding gene, answer TRUE, otherwise NA"
+    steps:
+      - methodology: "NCBI Data"
+        actions:
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gene&retmax=5&retmode=json&sort=relevance&term={term}"
+            data_to_extract: "list of identifiers"
+            is_api: true
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&retmax=20&retmode=json&id={list of all identifiers}"
+            data_to_extract: "extract protein coding genes"
+            is_api: true
+            preferences: "term"
+
+  GENE_SNP_ASSOCIATION:
+    steps:
+      - methodology: "NCBI Data"
+        actions:
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=snp&retmax=5&retmode=json&sort=relevance&term={term}"
+            data_to_extract: "list of identifiers"
+            is_api: true
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=snp&retmax=20&retmode=json&id={list of all identifiers}"
+            data_to_extract: "extract genes associated with SNP"
+            is_api: true
+            preferences: "term"
+
+  GENE_NAME_CONVERSION:
+    steps:
+      - methodology: "NCBI Data"
+        actions:
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gene&retmax=5&retmode=json&sort=relevance&term={term}"
+            data_to_extract: "list of identifiers"
+            is_api: true
+          - url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&retmax=20&retmode=json&id={list of all identifiers}"
+            data_to_extract: "extract gene name conversion"
+            is_api: true
+            preferences: "term"
+
+  DNA_TO_HUMAN_GENOME:
+    decision_criteria: "the answer is chr<chromosome_number>:<start_position>-<end_position>"
+    steps:
+      - methodology: "UCSC Data"
+        actions:
+          - url: "https://genome.ucsc.edu/cgi-bin/hgBlat?userSeq={term}&type=DNA&db=hg38&output=json"
+            is_api: true
+            preferences: "term"
+
+  DNA_TO_MULTIPLE_SPECIES:
+    decision_criteria: "The organism related to the sequence"
+    steps:
+      - methodology: "Blast Data"
+        actions:
+          - url: "https://blast.ncbi.nlm.nih.gov/blast/Blast.cgi?CMD=Put&PROGRAM=blastn&MEGABLAST=on&DATABASE=nt&FORMAT_TYPE=XML&QUERY={term}&HITLIST_SIZE=5"
+            data_to_extract: "RID"
+            is_api: false
+          - url: "https://blast.ncbi.nlm.nih.gov/blast/Blast.cgi?CMD=Get&FORMAT_TYPE=Text&RID={RID}&FORMAT_TYPE=Text"
+            data_to_extract: "extract species matches"
+            is_api: true
+            preferences: "term"

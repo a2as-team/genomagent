@@ -1,0 +1,50 @@
+{"question": "What are genes related to Hemolytic anemia due to phosphofructokinase deficiency?", "answer": "AK, PFKL", "gt": "PFKL"}
+{"question": "What are genes related to Distal renal tubular acidosis?", "answer": "ATP6V1B1, KCNJ1, ATP6V0A4, SLC4A1", "gt": "SLC4A1, ATP6V0A4"}
+{"question": "What are genes related to Pseudohypoparathyroidism Ic?", "answer": "GNAS", "gt": "GNAS"}
+{"question": "What are genes related to Glycine N-methyltransferase deficiency?", "answer": "GNMT, GAMT", "gt": "GNMT"}
+{"question": "What are genes related to Meesmann corneal dystrophy?", "answer": "KRT3, KRT12", "gt": "KRT12, KRT3"}
+{"question": "What are genes related to Chronic atrial and intestinal dysrhythmia?", "answer": "SGOL1", "gt": "SGO1"}
+{"question": "What are genes related to Sensorineural deafness with mild renal dysfunction?", "answer": "BARTS4A, BSND", "gt": "BSND"}
+{"question": "What are genes related to Bile acid malabsorption?", "answer": "SLC10A2, AMACR, SLC51B", "gt": "SLC10A2, SLC51B"}
+{"question": "What are genes related to Immunodeficiency due to defect in MAPBP-interacting protein?", "answer": "ZNF630, AMELY, MAPKAP1, LINC00237", "gt": "LAMTOR2"}
+{"question": "What are genes related to Currarino syndrome?", "answer": "MNX1, PCSK5, GDF11", "gt": "MNX1"}
+{"question": "What are genes related to Intervertebral disc disease?", "answer": "COL9A2, COL9A3, COL11A1, ACAN, THBS2, CILP", "gt": "COL9A3"}
+{"question": "What are genes related to Otofaciocervical syndrome?", "answer": "PAX1, EYA1", "gt": "EYA1, PAX1"}
+{"question": "What are genes related to Brody myopathy?", "answer": "ATP2A1, HRAS, RNF31", "gt": "ATP2A1"}
+{"question": "What are genes related to Neurodevelopmental disorder with gait disturbance?", "answer": "NEDWMG", "gt": "TCEAL1"}
+{"question": "What are genes related to Mitochondrial DNA depletion syndrome 4A Alpers type?", "answer": "POLG", "gt": "POLG"}
+{"question": "What are genes related to Nephropathy due to CFHR5 deficiency?", "answer": "CFHR5", "gt": "CFHR5"}
+{"question": "What are genes related to Achromatopsia?", "answer": "GNAT2, CNGA3, PDE6H, CNGB3, ATF6, LRIF1", "gt": "CNGA3, CNGB3, GNAT2, PDE6H, ATF6"}
+{"question": "What are genes related to Hyperphenylalaninemia?", "answer": "PCBD1, GCH1, SORBS1, DNAJC12, PAH, QDPR, PTS", "gt": "PTS, GCH1, QDPR, PCBD1, DNAJC12, PAH"}
+{"question": "What are genes related to EDICT syndrome?", "answer": "MIR184", "gt": "MIR184"}
+{"question": "What are genes related to Gastrointestinal defects and immunodeficiency syndrome?", "answer": "GIDID1, GIDID2", "gt": "PI4KA, TTC7A"}
+{"question": "What are genes related to Cleft palate with ankyloglossia?", "answer": "TBX22, CPXCR1", "gt": "TBX22"}
+{"question": "What are genes related to Neurodevelopmental disorder with nonspecific brain abnormalities and with or without seizures?", "answer": "NEDSBAS", "gt": "DLL1"}
+{"question": "What are genes related to Spondylocarpotarsal synostosis syndrome?", "answer": "MYH3, FLNB, RFLNA", "gt": "FLNB"}
+{"question": "What are genes related to Haim-Munk syndrome?", "answer": "CTSC", "gt": "CTSC"}
+{"question": "What are genes related to Sialidosis?", "answer": "LAMP1, NEU1, NEU4, CTSA, SLC44A4", "gt": "NEU1"}
+{"question": "What are genes related to Siddiqi syndrome?", "answer": "B2M, VAMP7, BCS1L, FITM2, ARK2N", "gt": "FITM2"}
+{"question": "What are genes related to Corneal fleck dystrophy?", "answer": "PAX6, PIKFYVE", "gt": "PIKFYVE"}
+{"question": "What are genes related to Liver failure?", "answer": "ILFS1, ILFS2, ILFS3, LFIT", "gt": "TRMU"}
+{"question": "What are genes related to Proteasome-associated autoinflammatory syndrome?", "answer": "PSMA3, PSMB10, PSMB9, PSMB8, PSMB4, PSMG2, POMP", "gt": "PSMB9, PSMG2, POMP, PSMB10"}
+{"question": "What are genes related to Orofaciodigital syndrome XIV?", "answer": "C2CD3", "gt": "C2CD3"}
+{"question": "What are genes related to Trichoepithelioma?", "answer": "ARHGAP36, PTCH1, CYLD", "gt": "CYLD"}
+{"question": "What are genes related to Medullary thyroid carcinoma?", "answer": "RET, NRAS, CTAG1B, FOXE1", "gt": "RET"}
+{"question": "What are genes related to Type diabetes mellitus?", "answer": "T1DX, T1D3, T1D7, T1D8, T1D11, T1D13, T1D15, TID17, T1D18, T1D21, T1D24", "gt": "HNF1B, IL6, GPD2, HMGA1, IRS1, NEUROD1, IL6"}
+{"question": "What are genes related to Buschke-Ollendorff syndrome?", "answer": "LEM DOMAIN-CONTAINING PROTEIN 3, LEMD3", "gt": "LEMD3"}
+{"question": "What are genes related to Vascular malformation?", "answer": "VMPI, CMAVM1, LMPHM2, CMAVM2, MICCAP, LMPHM4, LMPHM9, LMPHM12, LMPHM3, HBMS", "gt": "ELMO2"}
+{"question": "What are genes related to Acrocallosal syndrome?", "answer": "ACTB, GLI3, KIF7", "gt": "KIF7"}
+{"question": "What are genes related to Congenital disorder of deglycosylation?", "answer": "MAN2C1, ATP6AP1, NGLY1, CANT1", "gt": "NGLY1, MAN2C1"}
+{"question": "What are genes related to Spinal muscular atrophy with congenital bone fractures?", "answer": "LMNA, PLS3, TRIP4, ASCC1, SMABF1, SMABF2", "gt": "TRIP4, ASCC1"}
+{"question": "What are genes related to B-cell immunodeficiency?", "answer": "B-CELL IMMUNODEFICIENCY, DISTAL LIMB ANOMALIES, AND UROGENITAL MALFORMATIONS; BILU, SIDEROBLASTIC ANEMIA WITH B-CELL IMMUNODEFICIENCY, PERIODIC FEVERS, AND DEVELOPMENTAL DELAY; SIFD", "gt": "TOP2B"}
+{"question": "What are genes related to Immunodeficiency with inflammatory disease and congenital thrombocytopenia?", "answer": "TERT, ARPC1B, STIM1", "gt": "ARPC1B"}
+{"question": "What are genes related to Split-foot malformation with mesoaxial polydactyly?", "answer": "TP63, MAP3K20", "gt": "MAP3K20"}
+{"question": "What are genes related to Pigmented nodular adrenocortical disease?", "answer": "PRKAR1A, PRKACA, PDE8B, PDE11A", "gt": "PRKAR1A, PDE11A, PDE8B"}
+{"question": "What are genes related to Superoxide dismutase?", "answer": "SOD1, SOD2, SOD3, CCS", "gt": "SOD3"}
+{"question": "What are genes related to Leukoencephalopathy with dystonia and motor neuropathy?", "answer": "NDUFS1, SCP2", "gt": "SCP2"}
+{"question": "What are genes related to Intracranial hemorrhage in brain cerebrovascular malformations?", "answer": "ANIB1, ANIB2, ANIB3, ANIB4, ANIB5, ANIB6, ANIB7, ANIB8, ANIB9, ANIB10, ANIB11, ANIB12, NEDIHSS", "gt": "IL6"}
+{"question": "What are genes related to Multiple system atrophy?", "answer": "MSA1", "gt": "COQ2"}
+{"question": "What are genes related to Cone dystrophy?", "answer": "CORD2, RCD1, CORDX2, COD3, CORD7, CORD8, NFRCD, CORD13, CORD17, CORD19, MDCD", "gt": "PDE6C, GUCA1A"}
+{"question": "What are genes related to Holt-Oram syndrome?", "answer": "TBX22, NKX2-5, TBX5, TBX3, TBX1, SALL4, WWTR1", "gt": "TBX5"}
+{"question": "What are genes related to Lichtenstein-Knorr syndrome?", "answer": "SLC9A1", "gt": "SLC9A1"}
+{"question": "What are genes related to Ablepharon-macrostomia syndrome?", "answer": "TOP2B,TWIST2,FRAS1", "gt": "TWIST2"}
